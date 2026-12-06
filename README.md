@@ -30,16 +30,6 @@ I'm a front-end learner with about **five months of experience learning HTML, CS
 
 </div>
 
-## 🎬 Featured Project
-
-### Filimo Project
-
-A Persian, right-to-left streaming-service interface inspired by Filimo. This front-end project includes a hero slider, content cards, and filter controls. Some links and filters are still under development.
-
-**Built with:** HTML · CSS · Tailwind CSS · JavaScript
-
-[![View Project](https://img.shields.io/badge/View_Project-1cb561?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mojtabadev9/filimoproject)
-
 ## 🚀 What I'm Working On
 
 - Writing cleaner and more maintainable front-end code
